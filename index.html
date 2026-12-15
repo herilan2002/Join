@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClipForge AI — Auto Clip Video</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">✦</span><span>ClipForge <b>AI</b></span></div>
+        <nav>
+          <a class="active" href="#workspace">◫ <span>Workspace</span></a>
+          <a href="#clips">▣ <span>Clip saya</span></a>
+          <a href="#settings">⚙ <span>Pengaturan</span></a>
+        </nav>
+        <div class="sidebar-foot"><span class="status-dot"></span> Mesin AI siap</div>
+      </aside>
+
+      <section class="content" id="workspace">
+        <header class="topbar">
+          <div><p class="eyebrow">AUTO CLIP STUDIO</p><h1>Ubah video panjang jadi clip pendek.</h1></div>
+          <button class="icon-button" id="themeButton" aria-label="Ubah tema">☼</button>
+        </header>
+
+        <section class="hero-grid">
+          <div class="upload-card" id="dropZone">
+            <div class="upload-icon">↑</div>
+            <h2>Tarik video ke sini</h2>
+            <p>atau pilih file MP4, MOV, WEBM hingga 2 GB</p>
+            <label class="primary-button" for="videoInput">Pilih video</label>
+            <input id="videoInput" type="file" accept="video/*" hidden />
+            <div class="file-status" id="fileStatus">Belum ada video dipilih</div>
+          </div>
+
+          <div class="settings-card" id="settings">
+            <div class="card-title"><span>⚡</span><h2>Pengaturan AI</h2></div>
+            <label>Gaya clip
+              <select id="styleSelect">
+                <option value="viral">Viral & dinamis</option>
+                <option value="educational">Edukasi & jelas</option>
+                <option value="story">Storytelling</option>
+              </select>
+            </label>
+            <label>Jumlah clip <output id="countOutput">3 clip</output>
+              <input id="countInput" type="range" min="1" max="6" value="3" />
+            </label>
+            <label class="toggle-row"><span>Subtitle otomatis</span><input id="subtitleToggle" type="checkbox" checked /><i></i></label>
+            <button class="analyze-button" id="analyzeButton" disabled><span>✦</span> Analisis dengan AI</button>
+          </div>
+        </section>
+
+        <section class="results-section" id="clips">
+          <div class="section-heading"><div><p class="eyebrow">HASIL ANALISIS</p><h2>Clip pilihan AI</h2></div><button id="exportButton" class="secondary-button" disabled>↓ Export rencana edit</button></div>
+          <div id="emptyState" class="empty-state"><div>✦</div><h3>Hasil terbaikmu akan muncul di sini</h3><p>Upload video, lalu biarkan AI menemukan momen paling menarik.</p></div>
+          <div id="clipGrid" class="clip-grid"></div>
+        </section>
+      </section>
+    </main>
+    <video id="hiddenVideo" class="hidden-video" preload="metadata"></video>
+    <div id="toast" class="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
