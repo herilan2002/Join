@@ -1,0 +1,88 @@
+{
+  "app": "ClipForge AI",
+  "source": "109722.mp4",
+  "settings": {
+    "style": "viral",
+    "subtitles": false
+  },
+  "clips": [
+    {
+      "id": 1,
+      "start": 270.3543008,
+      "end": 288.3543008,
+      "score": 97,
+      "title": "Hook paling menarik",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    },
+    {
+      "id": 2,
+      "start": 1042.7951602285714,
+      "end": 1060.7951602285714,
+      "score": 94,
+      "title": "Momen paling engaging",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    },
+    {
+      "id": 3,
+      "start": 1815.2360196571428,
+      "end": 1833.2360196571428,
+      "score": 91,
+      "title": "Potensi viral tertinggi",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    },
+    {
+      "id": 4,
+      "start": 2587.6768790857145,
+      "end": 2605.6768790857145,
+      "score": 88,
+      "title": "Hook paling menarik",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    },
+    {
+      "id": 5,
+      "start": 3360.117738514286,
+      "end": 3378.117738514286,
+      "score": 85,
+      "title": "Momen paling engaging",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    },
+    {
+      "id": 6,
+      "start": 4132.558597942857,
+      "end": 4150.558597942857,
+      "score": 82,
+      "title": "Potensi viral tertinggi",
+      "tags": [
+        "hook",
+        "high energy",
+        "viral"
+      ],
+      "subtitle": false
+    }
+  ]
+}
